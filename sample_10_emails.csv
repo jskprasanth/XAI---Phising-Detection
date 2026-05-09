@@ -1,0 +1,11 @@
+email_text,label
+Urgent: Your account has been suspended. Click to verify your identity immediately: http://secure-account-verify.com,phishing
+We detected unusual activity on your bank account. Verify now: http://bank-alert-verify.net,phishing
+Congratulations! You won a $500 voucher. Claim here: http://claim-your-prize.org,phishing
+Your parcel could not be delivered. Reconfirm address: http://delivery-confirm.info,phishing
+Final notice: Update your payment information to avoid service interruption: http://billing-update-secure.co,phishing
+Team: Reminder — project kickoff meeting tomorrow at 10 AM in Conference Room B.,legitimate
+Invoice #1024 for your recent purchase is attached. Please review and confirm.,legitimate
+Happy Holidays! Our office will be closed Dec 25–26. Wishing you a great season.,legitimate
+Your subscription renewal for Premium has been processed successfully. No action required.,legitimate
+Reminder: Please complete the mandatory cybersecurity training by Friday.,legitimate
